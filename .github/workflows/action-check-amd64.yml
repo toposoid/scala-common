@@ -1,16 +1,13 @@
 name: Header Check Action
 on:
-  push:
-    branches:
-      - feature
-  workflow_dispatch:
+  workflow_call:
 env:
   PJ_ACTOR: toposoid
   PJ_REPO: scala-common
   PJ_BRANCH: feature
   PJ_VERSION: 0.7-SNAPSHOT
 jobs:
-  header-check_scala-common:
+  header-check_scala-common-amd64:
     runs-on: ubuntu-24.04
     steps:
       - name: Clone ${{ env.PJ_REPO }}
