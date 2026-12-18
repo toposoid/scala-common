@@ -5,3 +5,10 @@ project/target/
 *.class
 *.log
 .bsp/
+.metals/
+.vscode/
+docker-compose-dev.yml
+project/metals.sbt
+project/project
+.bloop
+.devcontainer
