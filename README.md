@@ -1,7 +1,7 @@
 # scala-common
 This is a common library used by [Linked Ideal LLC.](https://linked-ideal.com/) in Scala projects.
 
-[![Header Check Action](https://github.com/toposoid/scala-common/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/scala-common/actions/workflows/action.yml)
+[![.github/workflows/action-main.yml](https://github.com/toposoid/scala-common/actions/workflows/action-main.yml/badge.svg)](https://github.com/toposoid/scala-common/actions/workflows/action-main.yml)
 ## Requirements
 Scala version 3.3.6,   
 Sbt version 1.9.0
