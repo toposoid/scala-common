@@ -3,7 +3,7 @@ import sbt.Keys.libraryDependencies
 import de.heikoseeberger.sbtheader.License
 
 ThisBuild / scalaVersion     := "3.3.6"
-ThisBuild / version          := "0.7-SNAPSHOT"
+ThisBuild / version          := "0.7"
 ThisBuild / organization     := "com.ideal.linked"
 ThisBuild / organizationName := "common"
 
